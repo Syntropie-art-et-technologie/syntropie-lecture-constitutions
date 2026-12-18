@@ -1,0 +1,2 @@
+# Aucune dépendance externe : bibliothèque standard uniquement.
+# No external dependency: standard library only.

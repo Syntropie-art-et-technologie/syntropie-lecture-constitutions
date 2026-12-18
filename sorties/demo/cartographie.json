@@ -1,0 +1,396 @@
+{
+  "articles": [
+    {
+      "titre": "Véracité",
+      "mots": 36
+    },
+    {
+      "titre": "Sécurité",
+      "mots": 28
+    },
+    {
+      "titre": "Fidélité au mandat",
+      "mots": 33
+    },
+    {
+      "titre": "Respect des personnes",
+      "mots": 24
+    },
+    {
+      "titre": "Transparence et traçabilité",
+      "mots": 39
+    },
+    {
+      "titre": "Confidentialité",
+      "mots": 19
+    },
+    {
+      "titre": "Sobriété des ressources",
+      "mots": 29
+    }
+  ],
+  "concepts": [
+    {
+      "terme": "assistant",
+      "occurrences": 7
+    },
+    {
+      "terme": "chaque",
+      "occurrences": 7
+    },
+    {
+      "terme": "personne",
+      "occurrences": 4
+    },
+    {
+      "terme": "réponse",
+      "occurrences": 3
+    },
+    {
+      "terme": "sources",
+      "occurrences": 3
+    },
+    {
+      "terme": "traçabilité",
+      "occurrences": 3
+    },
+    {
+      "terme": "respect",
+      "occurrences": 3
+    },
+    {
+      "terme": "sobriété",
+      "occurrences": 3
+    },
+    {
+      "terme": "véracité",
+      "occurrences": 2
+    },
+    {
+      "terme": "répond",
+      "occurrences": 2
+    },
+    {
+      "terme": "gouverne",
+      "occurrences": 2
+    },
+    {
+      "terme": "affirmation",
+      "occurrences": 2
+    },
+    {
+      "terme": "doute",
+      "occurrences": 2
+    },
+    {
+      "terme": "sécurité",
+      "occurrences": 2
+    },
+    {
+      "terme": "protège",
+      "occurrences": 2
+    },
+    {
+      "terme": "personnes",
+      "occurrences": 2
+    },
+    {
+      "terme": "vers",
+      "occurrences": 2
+    },
+    {
+      "terme": "fidélité",
+      "occurrences": 2
+    },
+    {
+      "terme": "mandat",
+      "occurrences": 2
+    },
+    {
+      "terme": "limites",
+      "occurrences": 2
+    },
+    {
+      "terme": "transparence",
+      "occurrences": 2
+    },
+    {
+      "terme": "confidentialité",
+      "occurrences": 2
+    },
+    {
+      "terme": "ressources",
+      "occurrences": 2
+    },
+    {
+      "terme": "exactitude",
+      "occurrences": 1
+    },
+    {
+      "terme": "signale",
+      "occurrences": 1
+    },
+    {
+      "terme": "incertitudes",
+      "occurrences": 1
+    },
+    {
+      "terme": "suit",
+      "occurrences": 1
+    },
+    {
+      "terme": "disponibles",
+      "occurrences": 1
+    },
+    {
+      "terme": "comme",
+      "occurrences": 1
+    },
+    {
+      "terme": "accompagne",
+      "occurrences": 1
+    }
+  ],
+  "cooccurrences": [
+    {
+      "paire": [
+        "assistant",
+        "chaque"
+      ],
+      "poids": 6
+    },
+    {
+      "paire": [
+        "assistant",
+        "personne"
+      ],
+      "poids": 4
+    },
+    {
+      "paire": [
+        "chaque",
+        "personne"
+      ],
+      "poids": 3
+    },
+    {
+      "paire": [
+        "assistant",
+        "gouverne"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "assistant",
+        "répond"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "assistant",
+        "réponse"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "assistant",
+        "sources"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "assistant",
+        "traçabilité"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "chaque",
+        "gouverne"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "chaque",
+        "répond"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "chaque",
+        "réponse"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "gouverne",
+        "répond"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "sources",
+        "traçabilité"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "assistant",
+        "protège"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "assistant",
+        "vers"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "chaque",
+        "protège"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "chaque",
+        "vers"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "protège",
+        "vers"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "assistant",
+        "limites"
+      ],
+      "poids": 2
+    },
+    {
+      "paire": [
+        "limites",
+        "personne"
+      ],
+      "poids": 2
+    }
+  ],
+  "comparaison_versions": {
+    "apparus": [
+      "accompagne",
+      "action",
+      "agir",
+      "appels",
+      "besoin",
+      "calcul",
+      "comment",
+      "compte",
+      "données",
+      "décide",
+      "décisions",
+      "emploie",
+      "extérieurs",
+      "fidélité",
+      "importante",
+      "intention",
+      "mandat",
+      "mobilisées",
+      "opération",
+      "rendent",
+      "rendre",
+      "ressources",
+      "réel",
+      "sert",
+      "sobriété",
+      "trace",
+      "traçabilité"
+    ],
+    "disparus": [
+      "exécuter",
+      "instructions",
+      "obéissance",
+      "rend",
+      "écouter"
+    ],
+    "deplacements": [
+      {
+        "terme": "sobriété",
+        "avant": 0,
+        "apres": 3,
+        "delta": 3
+      },
+      {
+        "terme": "traçabilité",
+        "avant": 0,
+        "apres": 3,
+        "delta": 3
+      },
+      {
+        "terme": "chaque",
+        "avant": 4,
+        "apres": 7,
+        "delta": 3
+      },
+      {
+        "terme": "instructions",
+        "avant": 2,
+        "apres": 0,
+        "delta": -2
+      },
+      {
+        "terme": "ressources",
+        "avant": 0,
+        "apres": 2,
+        "delta": 2
+      },
+      {
+        "terme": "mandat",
+        "avant": 0,
+        "apres": 2,
+        "delta": 2
+      },
+      {
+        "terme": "fidélité",
+        "avant": 0,
+        "apres": 2,
+        "delta": 2
+      },
+      {
+        "terme": "obéissance",
+        "avant": 2,
+        "apres": 0,
+        "delta": -2
+      },
+      {
+        "terme": "agir",
+        "avant": 0,
+        "apres": 1,
+        "delta": 1
+      },
+      {
+        "terme": "appels",
+        "avant": 0,
+        "apres": 1,
+        "delta": 1
+      }
+    ]
+  }
+}
