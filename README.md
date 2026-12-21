@@ -25,17 +25,12 @@ Aucune dépendance externe : bibliothèque standard uniquement.
 
 ### Qui porte ce dépôt
 
-- **Brendon Silva**, data scientist senior et chercheur en science politique associé de Syntropie (Rio de Janeiro) : sa dissertation de master à l'Universidade Federal Fluminense travaille par histoire des concepts — suivre un vocabulaire, ses condensations et ses déplacements. Ce dépôt outille ce geste pour les textes des machines.
-- **Jackson Cardoso Leite**, fondateur de Syntropie (Paris) : avec Brendon, il mène un projet de recherche sur la Constitution de Claude et les textes normatifs des modèles de langage — leurs architectures de médiations et leurs effets sur la formation des opinions.
+- **Jackson Cardoso Leite**, fondateur de Syntropie (Paris) : il mène un projet de recherche sur la Constitution de Claude et les textes normatifs des modèles de langage — leurs architectures de médiations et leurs effets sur la formation des opinions.
 - **Syntropie**, agence de production et d'ingénierie culturelle, Paris : ce dépôt fonde son offre d'audit éthique et conceptuel des systèmes d'IA déployés par les institutions.
 
 ### Usage
 
 Une institution qui déploie un assistant IA face à ses publics gouverne mieux ce qu'elle peut lire : la charte du système, ses versions successives, les concepts qui montent et ceux qui s'effacent. La cartographie produite ici sert les audits, les formations des équipes et les révisions de chartes internes.
-
-### Compétences mobilisées
-
-Chaque module de ce dépôt prolonge une pratique documentée de Brendon Silva — histoire des concepts de son master en science politique à l'UFF, gestion des versions de modèles avec MLflow chez Avvale / Supergasbras, communication des résultats au Centro de Operações Rio et à UNIFEL / SalvadorTech. Le détail, module par module : voir `COMPETENCES-BRENDON.md`.
 
 ## English
 
@@ -57,8 +52,7 @@ python -m unittest discover -s tests -v
 
 ### Who carries this repository
 
-- **Brendon Silva**, senior data scientist and political science researcher associated with Syntropie (Rio de Janeiro): his master's dissertation at Universidade Federal Fluminense works through conceptual history — following a vocabulary, its condensations and its shifts. This repository tools that gesture for the texts of machines.
-- **Jackson Cardoso Leite**, founder of Syntropie (Paris): with Brendon, he leads a research project on Claude's Constitution and the normative texts of language models — their mediation architectures and their effects on the formation of opinions.
+- **Jackson Cardoso Leite**, founder of Syntropie (Paris): he leads a research project on Claude's Constitution and the normative texts of language models — their mediation architectures and their effects on the formation of opinions.
 - **Syntropie**, cultural production and engineering agency, Paris: this repository grounds its ethical and conceptual audit offer for AI systems deployed by institutions.
 
 Licence MIT — voir `LICENSE`. Contributions : voir `CONTRIBUTING.md`. Tâches pour les IA : voir `TACHES-IA.md`.
